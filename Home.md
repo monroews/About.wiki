@@ -2,9 +2,9 @@
 * [CEE 2550](https://github.com/AguaClara/team_resources/wiki/Syllabus)
 * [CEE 3520](https://github.com/AguaClara/CEE3520/wiki/Syllabus)
 * [CEE 3530](https://github.com/monroews/CEE3530/wiki/Syllabus)
-* CEE 4090
-* CEE 4560 - 4561
-* CEE 4590
+* [CEE 4090](https://github.com/AguaClara/team_resources/wiki/Syllabus)
+* [CEE 4560 - 456](1https://github.com/monroews/CEE4560/wiki)
+* [CEE 4590](https://github.com/monroews/CEE4590/wiki/Syllabus)
 
 # Textbooks
 * [AguaClara](https://aguaclara.github.io/Textbook/)
