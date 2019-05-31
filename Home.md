@@ -5,7 +5,8 @@
 * [CEE 4090: AguaClara Research](https://github.com/AguaClara/team_resources/wiki/Syllabus)
 * [CEE 4560 - 4561: Environmental Engineering in an International Context](https://github.com/monroews/CEE4560/wiki)
 * [CEE 4590: Water Treatment Capstone Design](https://github.com/monroews/CEE4590/wiki/Syllabus)
-* [CEE 3310: Fluid Mechanics (last taught in 2009](https://github.com/monroews/Fluids/wiki)
+* [CEE 3310: Fluid Mechanics (last taught in 2009)](https://github.com/monroews/Fluids/wiki)
+* [CEE 3320: Hydraulic Engineering](https://github.com/monroews/Hydraulics/wiki)
 # Textbooks
 * [AguaClara](https://aguaclara.github.io/Textbook/)
 * [Laboratory Research in Environmental Engineering](https://monroews.github.io/EnvEngLabTextbook/index.html)
