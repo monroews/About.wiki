@@ -18,4 +18,4 @@
 * [Spectrophometer](Spectrophometer)
 * [Gas Chromatograph](Gas_Chromatograph)
 
-# [AguaClara Designs (prior to 2017)](https://github.com/AguaClara/aguaclara/wiki/AguaClara-Designs)
+# [AguaClara Designs (prior to 2017)](https://github.com/AguaClara/Designs-2017)
