@@ -10,7 +10,7 @@
 # Textbooks
 * [AguaClara](https://aguaclara.github.io/Textbook/)
 * [Laboratory Research in Environmental Engineering](https://monroews.github.io/EnvEngLabTextbook/index.html)
-* 
+
 # Software
 * [AguaClara package](https://aguaclara.github.io/aguaclara/) and [AguaClara Package Tutorial Wiki](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [ProCoDA](ProCoDA)
