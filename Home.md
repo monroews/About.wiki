@@ -13,8 +13,8 @@
 
 # Software
 * [AguaClara package](https://aguaclara.github.io/aguaclara/) and [AguaClara Package Tutorial Wiki](https://aguaclara.github.io/aguaclara_tutorial/index.html)
-* [ProCoDA](ProCoDA)
-* [Spectrophometer](Spectrophometer)
-* [Gas Chromatograph](Gas_Chromatograph)
+* [ProCoDA](https://github.com/monroews/LabVIEW/wiki/ProCoDA)
+* [Spectrophometer](https://github.com/monroews/LabVIEW/wiki/Spectrophometer)
+* [Gas Chromatograph](https://github.com/monroews/LabVIEW/wiki/Gas_Chromatograph)
 
 # [AguaClara Designs (prior to 2017)](https://github.com/AguaClara/Designs-2017)
