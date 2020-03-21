@@ -8,8 +8,8 @@
 * [CEE 3320: Hydraulic Engineering](https://github.com/monroews/Hydraulics/wiki)
 
 # Textbooks
-* [AguaClara](https://aguaclara.github.io/Textbook/)
-* [Laboratory Research in Environmental Engineering](https://monroews.github.io/EnvEngLabTextbook/index.html)
+* [AguaClara](https://aguaclara.github.io/Textbook/) and [source code](https://github.com/AguaClara/Textbook)
+* [Laboratory Research in Environmental Engineering](https://monroews.github.io/EnvEngLabTextbook/index.html) and [source code](https://github.com/monroews/EnvEngLabTextbook)
 
 # Software to download
 * [AguaClara package](https://aguaclara.github.io/aguaclara/) and [AguaClara Package Tutorial Wiki](https://aguaclara.github.io/aguaclara_tutorial/index.html)
