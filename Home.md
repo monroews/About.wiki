@@ -16,9 +16,6 @@
 * [ProCoDA software](https://github.com/monroews/LabVIEW/wiki/ProCoDA) and [ProCoDA user guide](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html#procoda-process-control-and-data-acquisition)
 * [Spectrophometer](https://github.com/monroews/LabVIEW/wiki/Spectrophometer)
 
-# Hardware
-* [Modbus](https://github.com/monroews/LabVIEW/wiki/Modbus)
-
 # Recipes for great food
 * [Black beans and Onions](https://github.com/monroews/Recipes/wiki/Weber-Shirk-Famous-Black-Beans-(and-Onions))
 * [Gas Chromatograph](https://github.com/monroews/LabVIEW/wiki/Gas_Chromatograph)
