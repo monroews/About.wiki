@@ -14,6 +14,7 @@
 # Software to download
 * [AguaClara package](https://aguaclara.github.io/aguaclara/) and [AguaClara Package Tutorial Wiki](https://aguaclara.github.io/aguaclara_tutorial/index.html)
 * [ProCoDA software](https://github.com/monroews/LabVIEW/wiki/ProCoDA) and [ProCoDA user guide](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html#procoda-process-control-and-data-acquisition)
+* [Pilot Plant software](https://github.com/monroews/pilotPlant)
 * [Spectrophometer](https://github.com/monroews/LabVIEW/wiki/Spectrophometer)
 
 # Recipes for great food
